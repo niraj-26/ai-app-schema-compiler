@@ -40,10 +40,13 @@ Final Output (Validated JSON)
 ---
 
 ## Key Features
-- Multi-stage pipeline (not a single prompt)
-- Always returns valid JSON
-- Auto-detects and repairs schema errors
-- Handles vague and conflicting inputs
+- **Multi-Stage Pipeline** — 4 independent stages, not one giant prompt
+- **Strict Schema Enforcement** — Always returns valid JSON with required fields
+- **Validation + Repair Engine** — Detects inconsistencies and auto-repairs them
+- **Cross-Layer Consistency** — API roles must match Auth roles, UI pages must map to API
+- **Execution Awareness** — Output is verified to be usable, not just syntactically valid
+- **Failure Handling** — Handles vague, conflicting, and incomplete inputs gracefully
+
 
 ---
 
