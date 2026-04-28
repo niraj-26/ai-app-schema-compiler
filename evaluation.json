@@ -1,0 +1,26 @@
+{
+  "real_prompts": [
+    "Build a CRM with login, contacts, dashboard, role-based access, and premium plan with payments. Admins can see analytics.",
+    "Build an e-commerce store with product listings, cart, checkout, and order tracking.",
+    "Build a school management system with students, teachers, attendance, and grades.",
+    "Build a blog platform with posts, comments, categories, and admin moderation.",
+    "Build a hospital management system with patients, doctors, appointments, and billing.",
+    "Build a food delivery app with restaurants, menus, orders, and delivery tracking.",
+    "Build a project management tool with tasks, teams, deadlines, and progress tracking.",
+    "Build an inventory management system with products, suppliers, stock alerts, and reports.",
+    "Build a gym management app with memberships, classes, trainers, and payments.",
+    "Build a real estate platform with listings, agents, inquiries, and premium visibility."
+  ],
+  "edge_cases": [
+    "Build an app.",
+    "I want something with users and stuff.",
+    "Build a CRM but also make it a social media platform with games.",
+    "Build a system where admins are also users and users are also admins.",
+    "Make a payment system but no login required.",
+    "Build everything.",
+    "Same as before but different.",
+    "Build a platform for my business.",
+    "I need login and also no login.",
+    "Build a dashboard with all features."
+  ]
+}

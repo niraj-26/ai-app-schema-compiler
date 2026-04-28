@@ -1,0 +1,151 @@
+{
+  "total_prompts": 20,
+  "success_count": 20,
+  "failed_count": 0,
+  "success_rate": "100%",
+  "real_prompts_success": "10/10",
+  "edge_cases_success": "10/10",
+  "average_time_seconds": 13.55,
+  "results": [
+    {
+      "prompt": "Build a CRM with login, contacts, dashboard, role-based access, and premium plan with payments. Admins can see analytics.",
+      "type": "real",
+      "status": "success",
+      "time_seconds": 4.22,
+      "final_status": "valid"
+    },
+    {
+      "prompt": "Build an e-commerce store with product listings, cart, checkout, and order tracking.",
+      "type": "real",
+      "status": "success",
+      "time_seconds": 4.6,
+      "final_status": "valid"
+    },
+    {
+      "prompt": "Build a school management system with students, teachers, attendance, and grades.",
+      "type": "real",
+      "status": "success",
+      "time_seconds": 4.44,
+      "final_status": "valid"
+    },
+    {
+      "prompt": "Build a blog platform with posts, comments, categories, and admin moderation.",
+      "type": "real",
+      "status": "success",
+      "time_seconds": 6.09,
+      "final_status": "valid"
+    },
+    {
+      "prompt": "Build a hospital management system with patients, doctors, appointments, and billing.",
+      "type": "real",
+      "status": "success",
+      "time_seconds": 18.02,
+      "final_status": "valid"
+    },
+    {
+      "prompt": "Build a food delivery app with restaurants, menus, orders, and delivery tracking.",
+      "type": "real",
+      "status": "success",
+      "time_seconds": 16.47,
+      "final_status": "valid"
+    },
+    {
+      "prompt": "Build a project management tool with tasks, teams, deadlines, and progress tracking.",
+      "type": "real",
+      "status": "success",
+      "time_seconds": 14.19,
+      "final_status": "valid"
+    },
+    {
+      "prompt": "Build an inventory management system with products, suppliers, stock alerts, and reports.",
+      "type": "real",
+      "status": "success",
+      "time_seconds": 17.36,
+      "final_status": "valid"
+    },
+    {
+      "prompt": "Build a gym management app with memberships, classes, trainers, and payments.",
+      "type": "real",
+      "status": "success",
+      "time_seconds": 19.15,
+      "final_status": "valid"
+    },
+    {
+      "prompt": "Build a real estate platform with listings, agents, inquiries, and premium visibility.",
+      "type": "real",
+      "status": "success",
+      "time_seconds": 22.81,
+      "final_status": "valid"
+    },
+    {
+      "prompt": "Build an app.",
+      "type": "edge_case",
+      "status": "success",
+      "time_seconds": 10.68,
+      "final_status": "valid"
+    },
+    {
+      "prompt": "I want something with users and stuff.",
+      "type": "edge_case",
+      "status": "success",
+      "time_seconds": 16.33,
+      "final_status": "valid"
+    },
+    {
+      "prompt": "Build a CRM but also make it a social media platform with games.",
+      "type": "edge_case",
+      "status": "success",
+      "time_seconds": 19.54,
+      "final_status": "valid"
+    },
+    {
+      "prompt": "Build a system where admins are also users and users are also admins.",
+      "type": "edge_case",
+      "status": "success",
+      "time_seconds": 14.37,
+      "final_status": "valid"
+    },
+    {
+      "prompt": "Make a payment system but no login required.",
+      "type": "edge_case",
+      "status": "success",
+      "time_seconds": 12.27,
+      "final_status": "valid"
+    },
+    {
+      "prompt": "Build everything.",
+      "type": "edge_case",
+      "status": "success",
+      "time_seconds": 12.2,
+      "final_status": "valid"
+    },
+    {
+      "prompt": "Same as before but different.",
+      "type": "edge_case",
+      "status": "success",
+      "time_seconds": 15.21,
+      "final_status": "valid"
+    },
+    {
+      "prompt": "Build a platform for my business.",
+      "type": "edge_case",
+      "status": "success",
+      "time_seconds": 18.07,
+      "final_status": "valid"
+    },
+    {
+      "prompt": "I need login and also no login.",
+      "type": "edge_case",
+      "status": "success",
+      "time_seconds": 11.23,
+      "final_status": "valid"
+    },
+    {
+      "prompt": "Build a dashboard with all features.",
+      "type": "edge_case",
+      "status": "success",
+      "time_seconds": 13.78,
+      "final_status": "valid"
+    }
+  ]
+}
